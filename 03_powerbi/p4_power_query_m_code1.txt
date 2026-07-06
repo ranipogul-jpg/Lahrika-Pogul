@@ -1,0 +1,15 @@
+let
+    Source = Folder.Files("D:\DataForge_EDA_Sprint_2026_YOURID\01_data\raw"),
+    #"D:\DataForge_EDA_Sprint_2026_YOURID\01_data\raw\_dataset_raw csv1" = Source{[#"Folder Path"="D:\DataForge_EDA_Sprint_2026_YOURID\01_data\raw\",Name="dataset_raw.csv"]}[Content],
+    #"Imported CSV" = Csv.Document(#"D:\DataForge_EDA_Sprint_2026_YOURID\01_data\raw\_dataset_raw csv1",[Delimiter=",", Columns=18, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(#"Imported CSV", [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Row ID", Int64.Type}, {"Order ID", type text}, {"Order Date", type date}, {"Ship Date", type date}, {"Ship Mode", type text}, {"Customer ID", type text}, {"Customer Name", type text}, {"Segment", type text}, {"Country", type text}, {"City", type text}, {"State", type text}, {"Postal Code", Int64.Type}, {"Region", type text}, {"Product ID", type text}, {"Category", type text}, {"Sub-Category", type text}, {"Product Name", type text}, {"Sales", type number}}),
+    #"Trimmed Text" = Table.TransformColumns(#"Changed Type",{{"Customer Name", Text.Trim, type text}}),
+    #"Added Conditional Column" = Table.AddColumn(#"Trimmed Text", "profit_status", each if [Sales] >= 500 then "profit" else "not profit"),
+    #"Added Conditional Column1" = Table.AddColumn(#"Added Conditional Column", "Order_size", each if [Sales] > 1000 then "large order" else "small order"),
+    #"Inserted Year" = Table.AddColumn(#"Added Conditional Column1", "Year", each Date.Year([Order Date]), Int64.Type),
+    #"Inserted Date" = Table.AddColumn(#"Inserted Year", "Date", each DateTime.Date([Order Date]), type date),
+    #"Inserted Month" = Table.AddColumn(#"Inserted Date", "Month", each Date.Month([Order Date]), Int64.Type),
+    #"Removed Columns" = Table.RemoveColumns(#"Inserted Month",{"Date"})
+in
+    #"Removed Columns"

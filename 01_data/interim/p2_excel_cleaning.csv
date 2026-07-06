@@ -1,0 +1,651 @@
+Row Labels,Sum of Sales
+Alabama,19510.64
+Auburn,1766.83
+Decatur,3374.82
+Florence,1997.35
+Hoover,525.85
+Huntsville,2484.37
+Mobile,5462.99
+Montgomery,3722.73
+Tuscaloosa,175.7
+Arizona,35272.657
+Avondale,946.808
+Bullhead City,22.288
+Chandler,1067.403
+Gilbert,4172.382
+Glendale,2917.865
+Mesa,4037.74
+Peoria,1341.352
+Phoenix,11000.257
+Scottsdale,1466.307
+Sierra Vista,76.072
+Tempe,1070.302
+Tucson,6313.016
+Yuma,840.865
+Arkansas,11678.13
+Conway,301.96
+Fayetteville,3742.81
+Hot Springs,245.83
+Jonesboro,2915.32
+Little Rock,3560.35
+Pine Bluff,212.91
+Rogers,40.41
+Springdale,4.3
+Texarkana,654.24
+California,446306.4635
+Anaheim,5600.548
+Antioch,19.44
+Apple Valley,1915.081
+Bakersfield,1377.29
+Brentwood,5090.114
+Burbank,3247.158
+Camarillo,1467.5175
+Chico,2050.178
+Chula Vista,1041.62
+Citrus Heights,129.39
+Coachella,163.55
+Concord,2602.928
+Costa Mesa,1117.534
+Danville,1158.882
+Davis,32.4
+Dublin,22
+El Cajon,865.616
+Encinitas,591.981
+Escondido,94.548
+Fairfield,1470.584
+Fresno,7888.5285
+Hesperia,1213.1715
+Huntington Beach,2527.82
+Inglewood,3479.328
+La Mesa,367.53
+La Quinta,46.32
+Laguna Niguel,290.983
+Lake Elsinore,283.92
+Lake Forest,1625.536
+Lakewood,1583.683
+Lancaster,477.444
+Long Beach,3874.742
+Los Angeles,173420.181
+Manteca,452.182
+Mission Viejo,775.986
+Modesto,326.15
+Montebello,27.88
+Moreno Valley,1262.466
+Morgan Hill,545.01
+Murrieta,484.65
+Oakland,5964.418
+Oceanside,499.612
+Ontario,283.92
+Oxnard,1558.1
+Pasadena,4112.688
+Pico Rivera,145.9
+Pomona,1482.502
+Rancho Cucamonga,231.852
+Redding,333.576
+Redlands,2891.021
+Redondo Beach,1959.803
+Redwood City,41.904
+Riverside,1944.246
+Roseville,734.776
+Sacramento,7311.278
+Salinas,728.891
+San Bernardino,256.136
+San Clemente,90.058
+San Diego,47521.029
+San Francisco,109041.12
+San Gabriel,2061.01
+San Jose,6071.229
+San Luis Obispo,3.62
+San Mateo,75.18
+Santa Ana,3366.31
+Santa Barbara,3896.048
+Santa Clara,222.192
+Santa Maria,115.44
+Stockton,1227.6
+Sunnyvale,636.21
+Temecula,808.666
+Thousand Oaks,238.804
+Torrance,3132.268
+Vacaville,423.28
+Vallejo,1221.41
+Visalia,318.78
+Westminster,3583.486
+Whittier,444.768
+Woodland,264.662
+Yucaipa,50.8
+Colorado,31841.598
+Arvada,503.4
+Aurora,4083.51
+Broomfield,793.504
+Colorado Springs,3694.009
+Commerce City,146.352
+Denver,12198.793
+Englewood,124.056
+Fort Collins,935.252
+Greeley,30.352
+Littleton,72.294
+Longmont,915.088
+Louisville,4803.896
+Loveland,20.964
+Parker,1067.942
+Pueblo,1686.938
+Thornton,765.248
+Connecticut,13384.357
+Bristol,814.58
+Danbury,27.46
+Fairfield,4935.577
+Manchester,2126.28
+Meriden,1550.68
+Middletown,1154.61
+Milford,961.74
+Norwich,414.04
+Shelton,73.33
+Waterbury,1326.06
+Delaware,27322.999
+Dover,449.12
+Newark,20319.98
+Wilmington,6553.899
+District of Columbia,2865.02
+Washington,2865.02
+Florida,88436.532
+Apopka,904.554
+Boca Raton,63.008
+Boynton Beach,469.585
+Coral Gables,64.248
+Coral Springs,824.992
+Daytona Beach,272.3315
+Delray Beach,242.536
+Deltona,893.24
+Fort Lauderdale,4855.2125
+Hialeah,2338.949
+Hollywood,1070.474
+Homestead,132.552
+Jacksonville,39133.328
+Jupiter,2.064
+Kissimmee,751.984
+Lakeland,5606.8865
+Margate,15.552
+Melbourne,95.616
+Miami,8647.8265
+Miramar,1531.192
+North Miami,22.128
+Orlando,1740.08
+Ormond Beach,2.808
+Palm Coast,274.428
+Pembroke Pines,1714.3755
+Pensacola,2.214
+Plantation,1436.836
+Pompano Beach,90.44
+Port Orange,7.824
+Port Saint Lucie,248.95
+Saint Petersburg,753.184
+Sanford,225.546
+Tallahassee,7250.669
+Tamarac,1413.51
+Tampa,5196.0805
+West Palm Beach,141.328
+Georgia,48219.11
+Athens,1434.72
+Atlanta,17197.84
+Columbus,14801.37
+East Point,268.4
+Macon,364.01
+Marietta,2938.62
+Roswell,6652.32
+Sandy Springs,1997.03
+Smyrna,2130
+Warner Robins,434.8
+Idaho,4382.486
+Boise,1094.47
+Caldwell,455.632
+Lewiston,9.584
+Meridian,329.052
+Pocatello,1344.942
+Twin Falls,1148.806
+Illinois,79236.517
+Arlington Heights,14.112
+Aurora,7572.968
+Bloomington,963.94
+Bolingbrook,218.308
+Buffalo Grove,831.399
+Carol Stream,1305.81
+Champaign,151.96
+Chicago,47820.133
+Danville,43.372
+Decatur,2959.297
+Des Plaines,1493.212
+Elmhurst,891.628
+Evanston,1753.799
+Frankfort,97.632
+Freeport,215.82
+Glenview,158.376
+Highland Park,2035.096
+Naperville,1288.303
+Normal,366.744
+Oak Park,10.192
+Orland Park,339.96
+Oswego,321.978
+Palatine,116.312
+Park Ridge,685
+Peoria,501.48
+Quincy,330.284
+Rockford,3166.228
+Romeoville,8.952
+Saint Charles,1388.71
+Skokie,568.832
+Tinley Park,22.288
+Wheeling,737.142
+Woodstock,857.25
+Indiana,48718.4
+Bloomington,603.8
+Columbus,7960.4
+Elkhart,171.43
+Greenwood,1665.05
+Indianapolis,4834.1
+La Porte,1021.34
+Lafayette,19624.51
+Lawrence,1545.13
+Mishawaka,776.24
+New Albany,209.55
+New Castle,84.61
+Noblesville,3091.18
+Portage,16.28
+Richmond,5876.45
+South Bend,1238.33
+Iowa,4443.56
+Burlington,57.43
+Cedar Rapids,278.4
+Des Moines,2008.84
+Dubuque,1687.3
+Iowa City,9.99
+Marion,222.16
+Urbandale,149.12
+Waterloo,30.32
+Kansas,2914.31
+Garden City,312.38
+Manhattan,273.96
+Olathe,895.79
+Overland Park,606.91
+Wichita,825.27
+Kentucky,36458.39
+Bowling Green,211.81
+Florence,4541.8
+Georgetown,1786.42
+Henderson,15661.01
+Louisville,7275.39
+Murray,264.62
+Owensboro,71.18
+Richmond,6646.16
+Louisiana,9131.05
+Bossier City,1417.18
+Kenner,89.32
+Lafayette,5319.77
+Lake Charles,547.41
+Monroe,1757.37
+Maine,1270.53
+Bangor,1164.45
+Lewiston,106.08
+Maryland,23705.523
+Baltimore,6156.842
+Clinton,5514.251
+Columbia,10962.35
+Gaithersburg,405.92
+Hagerstown,43.8
+Laurel,152.59
+Rockville,469.77
+Massachusetts,28634.434
+Andover,435.85
+Beverly,2583.19
+Cambridge,502.09
+Everett,5661.878
+Franklin,5534.559
+Holyoke,301.96
+Lawrence,6109.062
+Leominster,217.49
+Lowell,4837.93
+Malden,228.38
+Marlborough,206.64
+New Bedford,235.97
+Quincy,946.175
+Revere,833.26
+Michigan,76136.074
+Ann Arbor,889.273
+Canton,818.13
+Dearborn,1603.31
+Dearborn Heights,1051.57
+Detroit,42446.944
+Grand Rapids,392.59
+Holland,137.86
+Jackson,15420.036
+Lansing,1610.286
+Lincoln Park,387.602
+Midland,5291.512
+Mount Pleasant,17.14
+Oak Park,580.86
+Rochester Hills,132.52
+Roseville,638.33
+Royal Oak,35.34
+Saginaw,395.86
+Sterling Heights,110.04
+Taylor,353.7
+Trenton,1765.195
+Westland,2057.976
+Minnesota,29863.15
+Apple Valley,137.94
+Coon Rapids,503.13
+Cottage Grove,144.36
+Eagan,214.28
+Lakeville,4260.95
+Maple Grove,882.87
+Minneapolis,16870.54
+Moorhead,543.86
+Rochester,1957.4
+Roseville,2215.52
+Saint Cloud,1331.82
+Saint Paul,192.83
+Woodbury,607.65
+Mississippi,10771.34
+Gulfport,166.5
+Hattiesburg,1722.84
+Jackson,7426.61
+Southaven,1455.39
+Missouri,22205.15
+Columbia,2990.04
+Gladstone,164.34
+Independence,2417.37
+Jefferson City,86.62
+Kirkwood,241.34
+Saint Charles,270.94
+Saint Louis,285.96
+Saint Peters,697.16
+Springfield,15051.38
+Montana,5589.352
+Billings,8.288
+Bozeman,43.66
+Great Falls,4605.58
+Helena,443.84
+Missoula,487.984
+Nebraska,7464.93
+Fremont,1119.01
+Grand Island,15.96
+Norfolk,17.43
+Omaha,6312.53
+Nevada,16729.102
+Henderson,1888.058
+Las Vegas,1834.02
+North Las Vegas,9801.002
+Reno,644.062
+Sparks,2561.96
+New Hampshire,7292.524
+Concord,2827.63
+Dover,4428.954
+Nashua,35.94
+New Jersey,34610.972
+Atlantic City,23.36
+Bayonne,183.4
+Belleville,1891.6
+Bridgeton,52.41
+Clifton,336.82
+East Orange,31.8
+Hackensack,1456.16
+Lakewood,14843.1
+Linden,115.36
+Morristown,5033.1
+New Brunswick,14.77
+Orange,211.11
+Passaic,1562.086
+Paterson,2243.21
+Perth Amboy,1717.08
+Plainfield,3727.92
+Vineland,647.966
+Westfield,519.72
+New Mexico,4783.522
+Albuquerque,2220.16
+Carlsbad,419.34
+Clovis,111.42
+Farmington,718.72
+Las Cruces,98.77
+Rio Rancho,1114.192
+Santa Fe,100.92
+New York,306361.147
+Auburn,1384.158
+Buffalo,9063.496
+Freeport,523.33
+Hempstead,2589.586
+Jamestown,4708.79
+Lindenhurst,55.48
+Long Beach,8434.1
+Mount Vernon,2119.632
+New Rochelle,977.658
+New York City,252462.547
+Niagara Falls,34.992
+Oceanside,3851.126
+Rochester,6017.13
+Rome,534.852
+Troy,1326.556
+Utica,575.05
+Watertown,4044.998
+Yonkers,7657.666
+North Carolina,55165.964
+Asheville,1475.376
+Burlington,12681.282
+Cary,505.208
+Chapel Hill,14.016
+Charlotte,13450.987
+Concord,5111.844
+Durham,879.96
+Fayetteville,3183.116
+Gastonia,895.06
+Goldsboro,34.944
+Greensboro,2406.78
+Greenville,2117.83
+Hickory,40.764
+Jacksonville,5579.855
+Monroe,1213.064
+Raleigh,4312.692
+Thomasville,151.292
+Wilmington,743.162
+Wilson,368.732
+North Dakota,919.91
+Fargo,919.91
+Ohio,75130.35
+Akron,2724.244
+Bowling Green,1865.565
+Cincinnati,1611.976
+Cleveland,5281.503
+Columbus,15900.793
+Cuyahoga Falls,29.094
+Dublin,2379.16
+Elyria,1.824
+Fairfield,2512.217
+Grove City,123.588
+Hamilton,328.224
+Kent,346.302
+Lakewood,1756.324
+Lancaster,8202.625
+Lorain,2015.111
+Marion,3010.986
+Medina,2477.722
+Mentor,693.13
+Newark,8128.069
+Parma,3815.788
+Springfield,4386.635
+Toledo,4358.935
+Troy,3180.535
+Oklahoma,19683.39
+Broken Arrow,2439.53
+Edmond,959.55
+Lawton,1057.49
+Muskogee,1721.7
+Norman,1351.33
+Oklahoma City,6596.82
+Tulsa,5556.97
+Oregon,17284.462
+Eugene,1465.032
+Gresham,2133.424
+Hillsboro,87.838
+Medford,90.218
+Portland,3905.181
+Redmond,1043.027
+Salem,1404.695
+Springfield,5761.265
+Tigard,1393.782
+Pennsylvania,116276.65
+Allentown,853.252
+Altoona,20.451
+Bethlehem,1689.634
+Chester,1968.479
+Lancaster,1211.395
+Philadelphia,108841.749
+Reading,873.712
+York,817.978
+Rhode Island,22525.026
+Cranston,3921.986
+Providence,15980.65
+Warwick,2426.84
+Woonsocket,195.55
+South Carolina,8481.71
+Columbia,6168.16
+Florence,1064.57
+Mount Pleasant,545.94
+North Charleston,284.25
+Rock Hill,11.85
+Summerville,406.94
+South Dakota,1315.56
+Aberdeen,25.5
+Rapid City,152.64
+Sioux Falls,1137.42
+Tennessee,30661.873
+Bartlett,88.96
+Bristol,436.602
+Chattanooga,988.803
+Clarksville,2217.73
+Columbia,5162.774
+Franklin,948.228
+Hendersonville,319.538
+Jackson,2117.212
+Johnson City,765.848
+Knoxville,3928.166
+Lebanon,488.896
+Memphis,5942.341
+Murfreesboro,337.333
+Nashville,6070.863
+Smyrna,848.579
+Texas,168572.5322
+Abilene,1.392
+Allen,290.206
+Amarillo,3773.0628
+Arlington,5847.772
+Austin,6057.982
+Baytown,10.368
+Beaumont,143.524
+Bedford,226.256
+Brownsville,1292.2268
+Bryan,65.84
+Carrollton,2047.534
+Cedar Hill,122.376
+College Station,291.042
+Conroe,111.672
+Coppell,135.936
+Corpus Christi,220.544
+Dallas,20127.9482
+Deer Park,6.924
+Edinburg,88.276
+El Paso,3546.064
+Fort Worth,6602.7064
+Frisco,57.504
+Garland,67.704
+Grand Prairie,1012.486
+Grapevine,41.528
+Haltom City,269.328
+Harlingen,471.404
+Houston,63956.1428
+Huntsville,6710.6168
+Irving,605.5
+Keller,6
+Laredo,1024.34
+League City,875.368
+Lubbock,592.564
+Mansfield,558.877
+Mcallen,866.716
+Mesquite,52.148
+Missouri City,6.37
+Odessa,976.124
+Pasadena,2477.458
+Pearland,494.996
+Pharr,1540.708
+Plano,3530.3746
+Port Arthur,737.0528
+Richardson,1288.464
+Round Rock,4854.0528
+San Angelo,650.636
+San Antonio,21843.528
+San Marcos,108.444
+Texas City,790.972
+The Colony,142.16
+Tyler,347.206
+Waco,606.1072
+Utah,11220.056
+Draper,263.65
+Layton,4.96
+Lehi,1516.726
+Logan,280.276
+Murray,146.318
+Orem,2994.088
+Pleasant Grove,2138.178
+Provo,2761.234
+Salt Lake City,802.776
+West Jordan,311.85
+Vermont,8929.37
+Burlington,8929.37
+Virginia,70636.72
+Alexandria,5519.57
+Arlington,14366.76
+Charlottesville,102.61
+Chesapeake,5996.72
+Hampton,2722.26
+Harrisonburg,4388.71
+Newport News,3321.95
+Richmond,5141.26
+Salem,2039.55
+Springfield,16628.53
+Suffolk,1597.9
+Virginia Beach,5752.13
+Waynesboro,3058.77
+Washington,135206.85
+Auburn,4.18
+Bellevue,103.622
+Bellingham,3790.24
+Covington,413.68
+Des Moines,3454.438
+Edmonds,2523.692
+Everett,3.856
+Kent,1351.254
+Longview,119.21
+Marysville,102.18
+Olympia,1020.448
+Pasco,2201.112
+Redmond,55.23
+Renton,1242.632
+Seattle,116106.322
+Spokane,2027.918
+Vancouver,686.836
+West Virginia,1209.824
+Wheeling,1209.824
+Wisconsin,31173.43
+Appleton,1671.31
+Eau Claire,1645.65
+Franklin,4774.25
+Green Bay,527.32
+Kenosha,3906.73
+La Crosse,830.41
+Madison,5346.79
+Milwaukee,10469.04
+Sheboygan,79.74
+Superior,1299.73
+Waukesha,54.5
+Wausau,317.48
+West Allis,250.48
+Wyoming,1603.136
+Cheyenne,1603.136
+Grand Total,2261536.783
